@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795906357.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "🛍️ Kit com 6 Taças de Vidro Decoradas para Sorvete e Sobremesa 135ml!",
+    "preco_de": "R$ 44,10",
+    "preco_por": "R$ 29,99",
+    "off": "32% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795905969.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 69,89",
     "off": "46% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795905673.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Regata Nike Dri-fit Feminina",
-    "preco_de": "R$ 129,00",
-    "preco_por": "R$ 69,99",
-    "off": "46% OFF",
-    "tag": "🎟 Cupom: MELIMODA"
   }
 ]

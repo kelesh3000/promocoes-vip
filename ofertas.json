@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795898196.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "🛍️ Churrasqueira a Carvão Americana com Tampa 2 em 1 Grelha e Defumador Aço",
+    "preco_de": "R$ 2.000,91",
+    "preco_por": "R$ 1.100,50",
+    "off": "45% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795897855.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 229,00",
     "off": "VIP",
     "tag": "🎟 Cupom: BLACKFRIDAY"
-  },
-  {
-    "imagem": "v_1795897508.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Câmera de Segurança Inteligente Intelbras iM3 C Branca",
-    "preco_de": "R$ 215,00",
-    "preco_por": "R$ 114,75",
-    "off": "47% OFF",
-    "tag": "🎟 Aplique o cupom de 30% OFF n"
   }
 ]

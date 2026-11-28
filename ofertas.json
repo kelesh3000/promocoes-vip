@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795909008.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Tinta Para Parede Fosca Econômica Glasu / Suvinil",
+    "preco_de": "R$ 259,00",
+    "preco_por": "R$ 140,13",
+    "off": "46% OFF",
+    "tag": "🎟 Cupom: MELINAFINAL 🎟️"
+  },
+  {
     "imagem": "v_1795908958.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 69,83",
     "off": "56% OFF",
     "tag": "🎟 Cupom: MELIMODA 🎟️"
-  },
-  {
-    "imagem": "v_1795908468.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "KIT ELSEVE COLÁGENO ​LIFTER SH + COND + LEAVE-IN DE MASSA 100ML",
-    "preco_de": "R$ 109,58",
-    "preco_por": "R$ 79,99",
-    "off": "27% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

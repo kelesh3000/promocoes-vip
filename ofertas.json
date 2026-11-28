@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795909948.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Tênis Fila Spry Masculino Original Academia Confortável",
+    "preco_de": "R$ 559,00",
+    "preco_por": "R$ 184,00",
+    "off": "67% OFF",
+    "tag": "🎟 Cupom: MELINAFINAL 🎟️"
+  },
+  {
     "imagem": "v_1795909716.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 84,90",
     "off": "53% OFF",
     "tag": "🎟 Cupom: MELINAFINAL 🎟️"
-  },
-  {
-    "imagem": "v_1795909236.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Kit 2 Poltronas Decorativas  Para Sala Pé Palito Lotus Suede Aninha Polt",
-    "preco_de": "R$ 824,77",
-    "preco_por": "R$ 684,56",
-    "off": "17% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

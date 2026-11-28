@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795901138.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Chinelo Masculino Havaianas Casual Dual Tiras Largas Macio",
+    "preco_de": "R$ 89,00",
+    "preco_por": "R$ 56,05",
+    "off": "37% OFF",
+    "tag": "🎟 Cupom: MELIMODA 🎟️"
+  },
+  {
     "imagem": "v_1795901077.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 46,33",
     "preco_por": "R$ 13,90",
     "off": "70% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795900459.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Kit 4 Cuecas Lupo Am Boxer Masculina",
-    "preco_de": "R$ 130,00",
-    "preco_por": "R$ 47,38",
-    "off": "64% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

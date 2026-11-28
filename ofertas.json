@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795905262.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Camiseta Oversized Larga Passeio Treino 100% Algodão Premium",
+    "preco_de": "R$ 70,00",
+    "preco_por": "R$ 32,25",
+    "off": "54% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795904917.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 68,10",
     "preco_por": "R$ 42,90",
     "off": "37% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795904567.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Geladeira LG Inverter 476L Duplex com Door Cooling Bivolt Black Inox",
-    "preco_de": "R$ 4.699,00",
-    "preco_por": "R$ 3.299,00",
-    "off": "30% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

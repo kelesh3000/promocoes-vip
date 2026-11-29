@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795976151.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "Kit 3 T-Shirts Oversized Colorful Algodão Cléa Store",
+    "preco_de": "R$ 386,14",
+    "preco_por": "R$ 169,90",
+    "off": "56% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795976015.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 75,99",
     "off": "62% OFF",
     "tag": "🎟 Cupom: FORTUNABLACKNOV 🎟️"
-  },
-  {
-    "imagem": "v_1795975778.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "CeraVe Creme Hidratante 85g",
-    "preco_de": "R$ 65,66",
-    "preco_por": "R$ 43,99",
-    "off": "33% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

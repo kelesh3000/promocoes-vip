@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795994455.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Vitamina B12 Metilcobalamina 60 Cápsulas Nutrify",
+    "preco_de": "R$ 42,00",
+    "preco_por": "R$ 20,65",
+    "off": "51% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795994196.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 69,90",
     "off": "53% OFF",
     "tag": "🎟 Cupom: ECONOMIZE 🎟️"
-  },
-  {
-    "imagem": "v_1795993715.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Sabão Lava Roupas em Cápsulas 5 em 1 Caixa 30/50 – Tira Manchas e Deixa ",
-    "preco_de": "R$ 75,94",
-    "preco_por": "R$ 35,69",
-    "off": "53% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

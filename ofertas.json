@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795989464.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Pantene Sérum Leave-in Bambu Força Nutrição Controle de Frizz 95 ml",
+    "preco_de": "R$ 49,90",
+    "preco_por": "R$ 18,75",
+    "off": "62% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795989396.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 69,53",
     "off": "50% OFF",
     "tag": "🎟 Resgate na página: Salve o c"
-  },
-  {
-    "imagem": "v_1795989000.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Kit Meia Kappa 3 Pares Cano Medio Branca Cinza E Preta",
-    "preco_de": "R$ 26,00",
-    "preco_por": "R$ 25,55",
-    "off": "VIP",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795979935.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "NUTRATA YOPRO 55G DISPLAY C/ 12 BARRAS - CHOCOLATE",
+    "preco_de": "R$ 135,90",
+    "preco_por": "R$ 85,40",
+    "off": "37% OFF",
+    "tag": "🎟 Cupom: CHOCOLATE"
+  },
+  {
     "imagem": "v_1795979799.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 499,00",
     "preco_por": "R$ 299,99",
     "off": "40% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795979669.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Wella Professionals Oil Reflections Óleo Capilar 30 ml",
-    "preco_de": "",
-    "preco_por": "R$ 77,89",
-    "off": "VIP",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

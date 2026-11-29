@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795968341.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Desinfetante Sanitário Harpic Cloro Forte, 200ml",
+    "preco_de": "R$ 103,80",
+    "preco_por": "R$ 5,88",
+    "off": "94% OFF",
+    "tag": "🎟 _Selecione \"programe e poupe"
+  },
+  {
     "imagem": "v_1795968277.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 250,00",
     "preco_por": "R$ 122,50",
     "off": "51% OFF",
-    "tag": "🎟 Cupom: MODAHOJE 🎟️"
-  },
-  {
-    "imagem": "v_1795968067.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Relógio Hugo Masculino Aço Preto 1530353",
-    "preco_de": "R$ 1.290,00",
-    "preco_por": "R$ 625,00",
-    "off": "52% OFF",
     "tag": "🎟 Cupom: MODAHOJE 🎟️"
   }
 ]

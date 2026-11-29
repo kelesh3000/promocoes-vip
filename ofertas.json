@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795986852.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Jogo de Banho 4 Peças Fio Cardado 100% Algodão Empire Urbano cinza Karsten",
+    "preco_de": "R$ 189,00",
+    "preco_por": "R$ 96,75",
+    "off": "49% OFF",
+    "tag": "🎟 Resgate na página: R$ 81 com"
+  },
+  {
     "imagem": "v_1795986642.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 55,94",
     "off": "31% OFF",
     "tag": "🎟 Cupom: SUPERPROMO 🎟️"
-  },
-  {
-    "imagem": "v_1795986159.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Kit 2 Travesseiros Antiestresse Carbono 50x70cm Camesa",
-    "preco_de": "R$ 189,00",
-    "preco_por": "R$ 74,92",
-    "off": "60% OFF",
-    "tag": "🎟 _Aplique o Cupom de 30% OFF "
   }
 ]

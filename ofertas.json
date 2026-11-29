@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795983635.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "🛍️ Spray Borrifador de Azeite Pulverizador automático para cozinha de vidro",
+    "preco_de": "R$ 19,97",
+    "preco_por": "R$ 13,98",
+    "off": "30% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795983280.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 187,06 no Pix",
     "off": "13% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795982953.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Teclado Sem Fio Logitech K250 Bluetooth com Conectividade Rápida e Fácil, D",
-    "preco_de": "R$ 129,90",
-    "preco_por": "R$ 71,91",
-    "off": "45% OFF",
-    "tag": "🎟 Resgate na página: Salve o c"
   }
 ]

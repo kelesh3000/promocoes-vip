@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795916672.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Sanduicheira Elétrica Cadence Click - 220V",
+    "preco_de": "R$ 159,90",
+    "preco_por": "R$ 64,38",
+    "off": "60% OFF",
+    "tag": "🎟 Resgate na página: Salve o c"
+  },
+  {
     "imagem": "v_1795916247.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 42,99",
     "preco_por": "R$ 22,39",
     "off": "48% OFF",
-    "tag": "🎟 Resgate na página: Salve o c"
-  },
-  {
-    "imagem": "v_1795914599.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Electrolux, Pote Hermetico, 12 unidades, A23122901, cinza",
-    "preco_de": "R$ 129,90",
-    "preco_por": "R$ 64,90",
-    "off": "50% OFF",
     "tag": "🎟 Resgate na página: Salve o c"
   }
 ]

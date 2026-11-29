@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795971671.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Kit Morte Súbita (Shampoo + Condicionador + Spray Reparaçao) - Lola From Ri",
+    "preco_de": "R$ 119,90",
+    "preco_por": "R$ 49,50",
+    "off": "59% OFF",
+    "tag": "🎟 _Selecione \"Programe e Poupe"
+  },
+  {
     "imagem": "v_1795971637.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 696,00",
     "preco_por": "R$ 289,00",
     "off": "58% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795971336.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Cortador de Cabelos Hair Stylo Mondial Preto/Prata CR-02",
-    "preco_de": "R$ 127,00",
-    "preco_por": "R$ 38,25",
-    "off": "70% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

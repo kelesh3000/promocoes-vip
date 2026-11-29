@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795972972.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Cafés Starbucks Colombia Moído - 250g",
+    "preco_de": "",
+    "preco_por": "R$ 40,75",
+    "off": "VIP",
+    "tag": "🎟 Resgate na página: Salve o c"
+  },
+  {
     "imagem": "v_1795972595.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 94,05",
     "off": "33% OFF",
     "tag": "🎟 Cupom: OFERTAS35 🎟️"
-  },
-  {
-    "imagem": "v_1795972117.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Kit  2 Galheteiros 2 em 1 470ml  Azeite Vinagre Molho de Soja Utensílio ",
-    "preco_de": "R$ 75,00",
-    "preco_por": "R$ 39,00",
-    "off": "48% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

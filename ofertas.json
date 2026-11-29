@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795913596.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Jogo De Toalhas Buddemeyer Frape Dots Banho 4 Peças",
+    "preco_de": "R$ 229,00",
+    "preco_por": "R$ 125,53",
+    "off": "45% OFF",
+    "tag": "🎟 Cupom: MELINAFINAL 🎟️"
+  },
+  {
     "imagem": "v_1795913420.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 63,74",
     "off": "57% OFF",
     "tag": "🎟 Cupom: MELIMODA 🎟️"
-  },
-  {
-    "imagem": "v_1795913265.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Oferta Imperdível Shopee",
-    "preco_de": "R$ 149,14",
-    "preco_por": "R$ 20,88",
-    "off": "86% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

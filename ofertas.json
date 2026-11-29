@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795987474.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "🛍️ FORMA PARA  BROWNIE  - 31.5X31.5X3",
+    "preco_de": "",
+    "preco_por": "R$ 47,90",
+    "off": "VIP",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795987357.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 55,98",
     "off": "VIP",
     "tag": "🎟 _Selecione \"programe e poupe"
-  },
-  {
-    "imagem": "v_1795986995.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Jogo  de Lençol Queen 600  fios Toque Aveludado",
-    "preco_de": "R$ 50,00",
-    "preco_por": "R$ 48,50",
-    "off": "VIP",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795977268.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Whey Protein Max Titanium, Sabor Cookies and Cream, 900g",
+    "preco_de": "R$ 199,89",
+    "preco_por": "R$ 141,00",
+    "off": "29% OFF",
+    "tag": "🎟 _Selecione \"programe e poupe"
+  },
+  {
     "imagem": "v_1795977086.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 149,90",
     "off": "46% OFF",
     "tag": "🎟 Cupom: 23500"
-  },
-  {
-    "imagem": "v_1795976918.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Torneira Banco De Cozinha Gourmet Misturador Extensível Cor Prata Escova",
-    "preco_de": "R$ 129,02",
-    "preco_por": "R$ 79,99",
-    "off": "38% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795979692.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Tênis Nike Uplift Sc Masculino",
+    "preco_de": "R$ 499,00",
+    "preco_por": "R$ 299,99",
+    "off": "40% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795979669.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 104,49",
     "preco_por": "R$ 78,37",
     "off": "25% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795979338.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Mop Spray Rodo Prático Eficiente Mágica Esfregão Reservatório Refil Micr",
-    "preco_de": "",
-    "preco_por": "R$ 59,90",
-    "off": "VIP",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

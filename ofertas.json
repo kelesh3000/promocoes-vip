@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795991315.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "🛍️ Cortador Fatiador Ralador Legumes  16 Em 1 Ou 6 Em 1 Kit Completo Escolh",
+    "preco_de": "R$ 65,56",
+    "preco_por": "R$ 39,99",
+    "off": "39% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795991143.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 70,90",
     "off": "25% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795990871.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Oferta Exclusiva Membros Amazon Prime.",
-    "preco_de": "",
-    "preco_por": "R$ 149,90",
-    "off": "VIP",
-    "tag": "🎟 NOVO CUPOM AMAZON"
   }
 ]

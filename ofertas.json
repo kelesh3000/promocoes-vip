@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795988870.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Fralda Pampers Premium Care Pants Tamanho G, Fácil de Vestir, 68 Unidades",
+    "preco_de": "R$ 151,59",
+    "preco_por": "R$ 85,49",
+    "off": "44% OFF",
+    "tag": "🎟 _Selecione \"programe e poupe"
+  },
+  {
     "imagem": "v_1795988528.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 396,00",
     "off": "60% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795988073.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Tramontina Jogo de Panelas Allegra em Aço Inox com Fundo Triplo 5 Peças",
-    "preco_de": "R$ 406,00",
-    "preco_por": "R$ 345,90",
-    "off": "15% OFF",
-    "tag": "🎟 CUPOM: BLACK60OFF"
   }
 ]

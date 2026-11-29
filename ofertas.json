@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795916247.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+    "preco_de": "R$ 2.399,00",
+    "preco_por": "R$ 759,00",
+    "off": "68% OFF",
+    "tag": "🎟 Resgate na página: Salve o c"
+  },
+  {
     "imagem": "v_1795915454.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 64,90",
     "off": "50% OFF",
     "tag": "🎟 Resgate na página: Salve o c"
-  },
-  {
-    "imagem": "v_1795914463.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Tênis Kappa Pulse Evo Masculino Feminino",
-    "preco_de": "R$ 299,00",
-    "preco_por": "R$ 163,99",
-    "off": "45% OFF",
-    "tag": "🎟 Cupom: MELIMODA 🎟️"
   }
 ]

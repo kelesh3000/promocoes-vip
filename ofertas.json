@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795913420.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Kit 12 Cuecas Boxer Reebok Classic Microfibra Sem Costura",
+    "preco_de": "R$ 199,00",
+    "preco_por": "R$ 99,99",
+    "off": "50% OFF",
+    "tag": "🎟 Cupom: MELIMODA 🎟️"
+  },
+  {
     "imagem": "v_1795913383.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 149,14",
     "preco_por": "R$ 20,88",
     "off": "86% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795913257.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Caixa Som Amplificada Philco/britania 250w Audio Pcx3800 Preto 127/220v",
-    "preco_de": "R$ 499,00",
-    "preco_por": "R$ 227,05",
-    "off": "54% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

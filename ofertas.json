@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795975699.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Secador de Cabelos Mondial 2000W - SCN-01",
+    "preco_de": "R$ 172,00",
+    "preco_por": "R$ 88,20",
+    "off": "49% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795975510.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 19,94",
     "off": "50% OFF",
     "tag": "🎟 _Selecione \"programe e poupe"
-  },
-  {
-    "imagem": "v_1795975267.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Kit Petisqueira Redonda com 5 Divisórias, Molheira Ramekin e 6 Garfinhos pa",
-    "preco_de": "R$ 40,26",
-    "preco_por": "R$ 28,99",
-    "off": "28% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795979125.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Azeite De Oliva Extra Virgem Andorinha - 500ml",
+    "preco_de": "R$ 33,56",
+    "preco_por": "R$ 18,84",
+    "off": "44% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795978983.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 496,80 no Pix",
     "off": "53% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795978800.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Cadeira de escritório com design ergonômico conforme NR-17, suporte lombar ",
-    "preco_de": "R$ 599,00",
-    "preco_por": "R$ 237,00",
-    "off": "60% OFF",
-    "tag": "🎟 Cupom: 69075"
   }
 ]

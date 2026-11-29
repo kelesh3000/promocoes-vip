@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795914599.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Electrolux, Pote Hermetico, 12 unidades, A23122901, cinza",
+    "preco_de": "R$ 129,90",
+    "preco_por": "R$ 64,90",
+    "off": "50% OFF",
+    "tag": "🎟 Resgate na página: Salve o c"
+  },
+  {
     "imagem": "v_1795914463.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 69,00",
     "preco_por": "R$ 52,82",
     "off": "23% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795914114.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi",
-    "preco_de": "R$ 2.707,00",
-    "preco_por": "R$ 1.079,10",
-    "off": "60% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

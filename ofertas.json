@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795968236.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Vonder, Parafusadeira e Furadeira 12 V",
+    "preco_de": "R$ 242,08",
+    "preco_por": "R$ 108,00",
+    "off": "55% OFF",
+    "tag": "🎟 Cupom: 23990"
+  },
+  {
     "imagem": "v_1795968105.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 441,90",
     "off": "30% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795968032.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Apple iPhone 16e de 128 GB — Branco",
-    "preco_de": "R$ 5.799,00",
-    "preco_por": "R$ 2.998,80",
-    "off": "48% OFF",
-    "tag": "🎟 Cupom: 128GB"
   }
 ]

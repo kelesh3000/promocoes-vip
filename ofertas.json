@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795982466.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Forno Elétrico Philco 50L Dupla Resistência PFE52P 127V",
+    "preco_de": "R$ 529,50",
+    "preco_por": "R$ 369,00",
+    "off": "30% OFF",
+    "tag": "🎟 CUPOM: DOMINGO30"
+  },
+  {
     "imagem": "v_1795982459.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 41,31",
     "off": "10% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795982089.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Termogênico Therma Burn 210mg De Cafeína 120 Caps Dark Lab Sabor Sem sabor",
-    "preco_de": "R$ 69,00",
-    "preco_por": "R$ 33,15",
-    "off": "52% OFF",
-    "tag": "🎟 Resgate na página: Activaste"
   }
 ]

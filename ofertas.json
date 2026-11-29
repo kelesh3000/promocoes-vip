@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795968067.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Relógio Hugo Masculino Aço Preto 1530353",
+    "preco_de": "R$ 1.290,00",
+    "preco_por": "R$ 625,00",
+    "off": "52% OFF",
+    "tag": "🎟 Cupom: MODAHOJE 🎟️"
+  },
+  {
     "imagem": "v_1795968062.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 174,99",
     "off": "10% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795967849.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Clear Shampoo Men Anticaspa Ice Cool Menthol 400Ml",
-    "preco_de": "R$ 31,99",
-    "preco_por": "R$ 20,04",
-    "off": "37% OFF",
-    "tag": "🎟 _Selecione \"programe e poupe"
   }
 ]

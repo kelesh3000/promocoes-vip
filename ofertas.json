@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795982247.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Panela de Pressão Elétrica Electrolux, Digital, 127 volts, 6L",
+    "preco_de": "R$ 739,90",
+    "preco_por": "R$ 383,10",
+    "off": "48% OFF",
+    "tag": "🎟 CUPOM: DOMINGO30"
+  },
+  {
     "imagem": "v_1795982195.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 469,90",
     "preco_por": "R$ 207,40",
     "off": "56% OFF",
-    "tag": "🎟 CUPOM: DOMINGO30"
-  },
-  {
-    "imagem": "v_1795981791.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Purificador de Água Electrolux PE15P, Gelada, Fria e Natural",
-    "preco_de": "R$ 556,00",
-    "preco_por": "R$ 454,99",
-    "off": "18% OFF",
     "tag": "🎟 CUPOM: DOMINGO30"
   }
 ]

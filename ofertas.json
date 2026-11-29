@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795978442.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Molho Barbecue Defumado Hellmann's Supreme Squeeze 380g",
+    "preco_de": "R$ 62,38",
+    "preco_por": "R$ 49,90",
+    "off": "20% OFF",
+    "tag": "🎟 _Selecione \"programe e poupe"
+  },
+  {
     "imagem": "v_1795978364.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "",
     "preco_por": "R$ 61,64",
     "off": "VIP",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795978093.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Calça Mom Jeans Feminina Cintura Alta Marmorizada",
-    "preco_de": "R$ 99,00",
-    "preco_por": "R$ 49,29",
-    "off": "50% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

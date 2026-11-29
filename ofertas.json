@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795967288.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Creatina Dark Lab Premium Pure em pó Sem sabor x 500g",
+    "preco_de": "R$ 99,00",
+    "preco_por": "R$ 38,99",
+    "off": "61% OFF",
+    "tag": "🎟 CUPOM: BATEUDESCONTO"
+  },
+  {
     "imagem": "v_1795967087.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 44,54",
     "off": "43% OFF",
     "tag": "🎟 Cupom: OFERTAS35 🎟️"
-  },
-  {
-    "imagem": "v_1795966837.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Tênis Advantage Base 2.0 adidas",
-    "preco_de": "R$ 299,00",
-    "preco_por": "R$ 199,99",
-    "off": "33% OFF",
-    "tag": "🎟 Cupom: TJ4MELI 🎟️"
   }
 ]

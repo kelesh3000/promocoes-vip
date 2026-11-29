@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795984371.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Jogo de Tabuleiro Devir Catan",
+    "preco_de": "R$ 354,00",
+    "preco_por": "R$ 259,90",
+    "off": "27% OFF",
+    "tag": "🎟 CUPOM: DOMINGO30"
+  },
+  {
     "imagem": "v_1795984365.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 70,00",
     "preco_por": "R$ 32,25",
     "off": "54% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795984116.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Aquecedor De Caneca De Café XINLEEN , Elétrico De Copos De Aquecimento R",
-    "preco_de": "",
-    "preco_por": "R$ 42,41",
-    "off": "VIP",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795981018.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Philips Walita Fritadeira Airfryer Série 1000 XL 6,2L, Preta, 220V",
+    "preco_de": "R$ 549,90",
+    "preco_por": "R$ 248,00",
+    "off": "55% OFF",
+    "tag": "🎟 CUPOM: DOMINGO30"
+  },
+  {
     "imagem": "v_1795980762.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 843,05",
     "off": "65% OFF",
     "tag": "🎟 Resgate na página: Salve o c"
-  },
-  {
-    "imagem": "v_1795980653.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Sandália Feminina Lumiss Flatform Confortável Enfeite Metalizado Tiras",
-    "preco_de": "R$ 199,72",
-    "preco_por": "R$ 71,90",
-    "off": "64% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

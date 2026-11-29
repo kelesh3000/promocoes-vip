@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795919524.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "NIVEA Creme Hidratante Lata 56g, Hidratação Profunda 24h, Corporal, Uso Diá",
+    "preco_de": "R$ 24,26",
+    "preco_por": "R$ 11,89",
+    "off": "51% OFF",
+    "tag": "🎟 _Selecione \"programe e poupe"
+  },
+  {
     "imagem": "v_1795919081.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 163,24",
     "off": "27% OFF",
     "tag": "🎟 CUPOM: MELINAFINAL"
-  },
-  {
-    "imagem": "v_1795917497.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Kit 3 Toalha Pano Microfibra Limpeza Automotiva 400gsm 40x40 Amarelo",
-    "preco_de": "R$ 53,00",
-    "preco_por": "R$ 29,48",
-    "off": "44% OFF",
-    "tag": "🎟 Resgate na página: Activaste"
   }
 ]

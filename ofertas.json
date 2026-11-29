@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795976015.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "NIVEA Creme Hidratante Lata 29g, Hidratação Profunda 24h, Corporal, Uso Diá",
+    "preco_de": "R$ 16,51",
+    "preco_por": "R$ 10,79",
+    "off": "35% OFF",
+    "tag": "🎟 _Selecione \"Programe e Poupe"
+  },
+  {
     "imagem": "v_1795975958.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 65,66",
     "preco_por": "R$ 43,99",
     "off": "33% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795975699.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Secador de Cabelos Mondial 2000W - SCN-01",
-    "preco_de": "R$ 172,00",
-    "preco_por": "R$ 88,20",
-    "off": "49% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

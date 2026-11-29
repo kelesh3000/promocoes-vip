@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795987024.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Gel de Limpeza Facial Principia, Com 2% de Ácido Salicílico, 200g",
+    "preco_de": "",
+    "preco_por": "R$ 55,98",
+    "off": "VIP",
+    "tag": "🎟 _Selecione \"programe e poupe"
+  },
+  {
     "imagem": "v_1795986995.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 1.275,69",
     "preco_por": "R$ 1.262,93",
     "off": "VIP",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795986516.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Tela Sombrite 90% 6x4m Bainha Reforçada Com Llhos Metálicos",
-    "preco_de": "R$ 403,13",
-    "preco_por": "R$ 122,55 no Pix",
-    "off": "70% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795913265.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "Oferta Imperdível Shopee",
+    "preco_de": "R$ 149,14",
+    "preco_por": "R$ 20,88",
+    "off": "86% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795913257.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 2.299,00",
     "off": "43% OFF",
     "tag": "🎟 Cupom: MELINAFINAL 🎟️"
-  },
-  {
-    "imagem": "v_1795912853.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Tênis Sandrini Storm Wave Masculino Casual Esportivo",
-    "preco_de": "R$ 187,00",
-    "preco_por": "R$ 47,49",
-    "off": "75% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795969806.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Air Fryer Philco 9,5L Visor Glass Redstone 1800W PAF95A 220V",
+    "preco_de": "R$ 579,00",
+    "preco_por": "R$ 314,00",
+    "off": "46% OFF",
+    "tag": "🎟 Cupom: 37700"
+  },
+  {
     "imagem": "v_1795969716.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 26,91",
     "off": "62% OFF",
     "tag": "🎟 _Selecione \"programe e poupe"
-  },
-  {
-    "imagem": "v_1795969401.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Kit 3 Short Linho Bermuda Premium Masculino Verão Hugo Jobs",
-    "preco_de": "R$ 124,00",
-    "preco_por": "R$ 68,40",
-    "off": "45% OFF",
-    "tag": "🎟 Cupom: PECHINCHA 🎟️"
   }
 ]

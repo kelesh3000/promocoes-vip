@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795913869.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Tênis Reserva Go Horizon Social Elegante Escritório Trabalho",
+    "preco_de": "R$ 299,00",
+    "preco_por": "R$ 190,00",
+    "off": "36% OFF",
+    "tag": "🎟 Cupom: MELIMODA 🎟️"
+  },
+  {
     "imagem": "v_1795913632.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 99,99",
     "off": "50% OFF",
     "tag": "🎟 Cupom: MELIMODA 🎟️"
-  },
-  {
-    "imagem": "v_1795913383.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Wap Af01 Airfryer 4,5l Visor Com Luz Interna Antiaderente 127V",
-    "preco_de": "R$ 555,00",
-    "preco_por": "R$ 204,00",
-    "off": "63% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

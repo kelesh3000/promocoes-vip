@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795980663.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+    "preco_de": "R$ 2.399,00",
+    "preco_por": "R$ 843,05",
+    "off": "65% OFF",
+    "tag": "🎟 Resgate na página: Salve o c"
+  },
+  {
     "imagem": "v_1795980653.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 119,20",
     "off": "50% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795979935.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "NUTRATA YOPRO 55G DISPLAY C/ 12 BARRAS - CHOCOLATE",
-    "preco_de": "R$ 135,90",
-    "preco_por": "R$ 85,40",
-    "off": "37% OFF",
-    "tag": "🎟 Cupom: CHOCOLATE"
   }
 ]

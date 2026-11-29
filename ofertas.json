@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795982856.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Camisa Reserva Masculino Polo Regular Essence",
+    "preco_de": "R$ 299,00",
+    "preco_por": "R$ 118,15",
+    "off": "60% OFF",
+    "tag": "🎟 Aplique o cupom de 15% OFF n"
+  },
+  {
     "imagem": "v_1795982760.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 369,00",
     "off": "30% OFF",
     "tag": "🎟 CUPOM: DOMINGO30"
-  },
-  {
-    "imagem": "v_1795982459.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Cadeira Eiffel Slim Giratória com Estofado ​Penteadeira Base Cromada Evolux",
-    "preco_de": "R$ 602,37",
-    "preco_por": "R$ 228,90",
-    "off": "62% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

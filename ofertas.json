@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795990885.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Melatonina Fini: Gomas Para Com Sabor Morango, Veganas e Sem Glúten - 120 U",
+    "preco_de": "R$ 95,00",
+    "preco_por": "R$ 70,90",
+    "off": "25% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795990871.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 699,90",
     "off": "30% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795990706.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Monitor Gamer TCL 25 Polegadas QD-Mini LED Full HD G64 300Hz 1ms (GtG) Free",
-    "preco_de": "R$ 1.799,00",
-    "preco_por": "R$ 767,15",
-    "off": "57% OFF",
-    "tag": "🎟 CUPOM: DOMINGO150"
   }
 ]

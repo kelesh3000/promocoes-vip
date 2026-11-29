@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795970243.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g",
+    "preco_de": "R$ 42,26",
+    "preco_por": "R$ 33,99",
+    "off": "20% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795970199.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 75,98",
     "off": "5% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795969806.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Air Fryer Philco 9,5L Visor Glass Redstone 1800W PAF95A 220V",
-    "preco_de": "R$ 579,00",
-    "preco_por": "R$ 314,00",
-    "off": "46% OFF",
-    "tag": "🎟 Cupom: 37700"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795989794.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "UNO Jogo de Cartas Flex para crianças a partir de 7 anos",
+    "preco_de": "R$ 46,99",
+    "preco_por": "R$ 16,24",
+    "off": "65% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795989732.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 269,00",
     "preco_por": "R$ 126,47",
     "off": "53% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795989464.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Pantene Sérum Leave-in Bambu Força Nutrição Controle de Frizz 95 ml",
-    "preco_de": "R$ 49,90",
-    "preco_por": "R$ 18,75",
-    "off": "62% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

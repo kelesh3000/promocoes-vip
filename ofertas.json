@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795984594.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "🛍️ Escada de Aço Carbono 4/6 Degraus – 150kg, Reforçada, Antiderrapante – P",
+    "preco_de": "R$ 599,29",
+    "preco_por": "R$ 455,46 no Pix",
+    "off": "24% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795984371.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 29,19",
     "preco_por": "R$ 19,90",
     "off": "32% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795984147.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Camiseta Oversized Larga Passeio Treino 100% Algodão Premium",
-    "preco_de": "R$ 70,00",
-    "preco_por": "R$ 32,25",
-    "off": "54% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

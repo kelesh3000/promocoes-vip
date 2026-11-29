@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795964328.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Brigadeiro de Colher FLORMEL Zero Açúcar 200 gramas",
+    "preco_de": "R$ 27,90",
+    "preco_por": "R$ 14,14",
+    "off": "49% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795964167.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 49,90",
     "off": "45% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795919847.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Speaker Philco Connection Bluetooth V.5.3 50w Pbs56",
-    "preco_de": "R$ 499,00",
-    "preco_por": "R$ 129,00",
-    "off": "74% OFF",
-    "tag": "🎟 CUPOM: MELINAFINAL"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795984847.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "Jogo de Panelas de Aço Inox Indução Tramontina 5 Peças Allegra",
+    "preco_de": "R$ 580,28",
+    "preco_por": "R$ 452,62",
+    "off": "22% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795984820.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 455,46 no Pix",
     "off": "24% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795984371.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Jogo de Tabuleiro Devir Catan",
-    "preco_de": "R$ 354,00",
-    "preco_por": "R$ 259,90",
-    "off": "27% OFF",
-    "tag": "🎟 CUPOM: DOMINGO30"
   }
 ]

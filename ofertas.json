@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795984200.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "SCOTCH 3M Fita Dupla-face Fixa Forte Extrema 12 mm x 2m 1 Unidade",
+    "preco_de": "R$ 29,19",
+    "preco_por": "R$ 19,90",
+    "off": "32% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795984147.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 539,00",
     "off": "23% OFF",
     "tag": "🎟 CUPOM: DOMINGO30"
-  },
-  {
-    "imagem": "v_1795983735.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Hiper Mass 1kg Growth Supplements - Sabor Chocolate",
-    "preco_de": "R$ 79,00",
-    "preco_por": "R$ 56,90",
-    "off": "28% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

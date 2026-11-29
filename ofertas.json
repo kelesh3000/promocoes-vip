@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795976764.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Mop Spray Powermaid",
+    "preco_de": "R$ 61,02",
+    "preco_por": "R$ 34,78",
+    "off": "43% OFF",
+    "tag": "🎟 Resgate na página: Salve o c"
+  },
+  {
     "imagem": "v_1795976625.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 39,99",
     "off": "43% OFF",
     "tag": "🎟 Resgate na página: Salve o c"
-  },
-  {
-    "imagem": "v_1795976433.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Cesta Madeira Natal  Redonda Cinto- Decoração Natal- Presente Natal",
-    "preco_de": "",
-    "preco_por": "R$ 29,90",
-    "off": "VIP",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

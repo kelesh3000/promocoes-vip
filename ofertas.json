@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795992738.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Concha y Toro Casillero Del Diablo Cabernet Sauvignon 750ml",
+    "preco_de": "R$ 69,90",
+    "preco_por": "R$ 33,24",
+    "off": "52% OFF",
+    "tag": "🎟 _Selecione \"programe e poupe"
+  },
+  {
     "imagem": "v_1795992572.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 6.799,00",
     "preco_por": "R$ 3.999,00",
     "off": "41% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795992286.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️  Kit Acessórios Banheiro Preto Fosco+Torneira Link+Válvula Click+Sifão+R",
-    "preco_de": "R$ 164,44",
-    "preco_por": "R$ 117,17 no Pix",
-    "off": "29% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

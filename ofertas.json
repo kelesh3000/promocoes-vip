@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795990503.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ",
+    "preco_de": "",
+    "preco_por": "R$ 1.991,00",
+    "off": "VIP",
+    "tag": "🎟 CUPOM: DOMINGO150"
+  },
+  {
     "imagem": "v_1795990366.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 299,00",
     "off": "48% OFF",
     "tag": "🎟 Cupom: MELI33M 🎟️"
-  },
-  {
-    "imagem": "v_1795990262.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Cristaleira 2 Portas 1 Gaveta e Led  Allure Linea Brasil",
-    "preco_de": "R$ 1.351,64",
-    "preco_por": "R$ 1.338,12",
-    "off": "VIP",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

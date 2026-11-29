@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795987904.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A 127V",
+    "preco_de": "R$ 289,00",
+    "preco_por": "R$ 170,80",
+    "off": "41% OFF",
+    "tag": "🎟 Cupom: 20475"
+  },
+  {
     "imagem": "v_1795987744.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 199,98",
     "preco_por": "R$ 129,99",
     "off": "35% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795987474.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ FORMA PARA  BROWNIE  - 31.5X31.5X3",
-    "preco_de": "",
-    "preco_por": "R$ 47,90",
-    "off": "VIP",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

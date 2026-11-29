@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795965009.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Mochila Grande Tática Militar Impermeável Reforçada 50 Litros De Trilhas Vi",
+    "preco_de": "R$ 139,00",
+    "preco_por": "R$ 94,90",
+    "off": "32% OFF",
+    "tag": "🎟 Cupom: MODAHOJE 🎟️"
+  },
+  {
     "imagem": "v_1795964985.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 149,90",
     "off": "47% OFF",
     "tag": "🎟 CUPOM: MODAHOJE"
-  },
-  {
-    "imagem": "v_1795964471.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Oferta Imperdível Shopee",
-    "preco_de": "R$ 15,87",
-    "preco_por": "R$ 10,00",
-    "off": "37% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

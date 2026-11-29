@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795919081.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Kit C/ 4 Toalha De Banho Gigante 80 X 150 Cm Atacado + Softmax",
+    "preco_de": "R$ 154,00",
+    "preco_por": "R$ 71,24",
+    "off": "54% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795918239.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 29,48",
     "off": "44% OFF",
     "tag": "🎟 Resgate na página: Activaste"
-  },
-  {
-    "imagem": "v_1795916672.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Sanduicheira Elétrica Cadence Click - 220V",
-    "preco_de": "R$ 159,90",
-    "preco_por": "R$ 64,38",
-    "off": "60% OFF",
-    "tag": "🎟 Resgate na página: Salve o c"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795912215.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original",
+    "preco_de": "R$ 129,00",
+    "preco_por": "R$ 56,99",
+    "off": "56% OFF",
+    "tag": "🎟 Cupom: MELIMODA 🎟️"
+  },
+  {
     "imagem": "v_1795911963.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 694,72",
     "preco_por": "R$ 395,99",
     "off": "43% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795911049.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Oferta Imperdível Shopee",
-    "preco_de": "R$ 256,35",
-    "preco_por": "R$ 140,99",
-    "off": "45% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795918239.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Apple iPhone 15 (128 GB) — Preto",
+    "preco_de": "R$ 5.999,00",
+    "preco_por": "R$ 3.419,10",
+    "off": "43% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795917879.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 159,90",
     "preco_por": "R$ 64,38",
     "off": "60% OFF",
-    "tag": "🎟 Resgate na página: Salve o c"
-  },
-  {
-    "imagem": "v_1795916247.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
-    "preco_de": "R$ 2.399,00",
-    "preco_por": "R$ 759,00",
-    "off": "68% OFF",
     "tag": "🎟 Resgate na página: Salve o c"
   }
 ]

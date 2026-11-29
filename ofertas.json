@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795912853.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Tênis Sandrini Storm Wave Masculino Casual Esportivo",
+    "preco_de": "R$ 187,00",
+    "preco_por": "R$ 47,49",
+    "off": "75% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795912843.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 359,50",
     "off": "15% OFF",
     "tag": "🎟 Cupom: MELINAFINAL 🎟️"
-  },
-  {
-    "imagem": "v_1795912359.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "ÓLEO MILAGROSO PANTENE CAPILAR FINALIZADOR LEAVE-IN 95ML",
-    "preco_de": "R$ 39,99",
-    "preco_por": "R$ 37,99",
-    "off": "5% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

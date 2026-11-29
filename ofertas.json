@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795964036.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "Azeite de Oliva Extra Virgem 500ml - Andorinha",
+    "preco_de": "R$ 49,83",
+    "preco_por": "R$ 29,90",
+    "off": "40% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795963995.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 11,89",
     "off": "51% OFF",
     "tag": "🎟 _Selecione \"programe e poupe"
-  },
-  {
-    "imagem": "v_1795919081.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Kit C/ 4 Toalha De Banho Gigante 80 X 150 Cm Atacado + Softmax",
-    "preco_de": "R$ 154,00",
-    "preco_por": "R$ 71,24",
-    "off": "54% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

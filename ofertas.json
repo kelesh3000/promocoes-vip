@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795965535.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Perfume Masculino Al Wataniah Attar Al Wesal 100ml Original",
+    "preco_de": "R$ 325,00",
+    "preco_por": "R$ 160,63",
+    "off": "51% OFF",
+    "tag": "🎟 CUPOM: TJ4MELI"
+  },
+  {
     "imagem": "v_1795965396.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 33,95",
     "off": "19% OFF",
     "tag": "🎟 CUPOM: DESCONTO ou MELISUPER"
-  },
-  {
-    "imagem": "v_1795965094.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Kit 5 Camisetas Dry All Black Alpha",
-    "preco_de": "R$ 249,00",
-    "preco_por": "R$ 117,45",
-    "off": "53% OFF",
-    "tag": "🎟 Cupom: MODAHOJE 🎟️"
   }
 ]

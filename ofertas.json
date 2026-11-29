@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795964471.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "Oferta Imperdível Shopee",
+    "preco_de": "R$ 15,87",
+    "preco_por": "R$ 10,00",
+    "off": "37% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795964434.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 75,89",
     "off": "52% OFF",
     "tag": "🎟 Resgate na página: Salve o c"
-  },
-  {
-    "imagem": "v_1795964036.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Azeite de Oliva Extra Virgem 500ml - Andorinha",
-    "preco_de": "R$ 49,83",
-    "preco_por": "R$ 29,90",
-    "off": "40% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

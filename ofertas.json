@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795990779.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "aparelho de jantar 42 peças Jogo de Jantar Porcelana Pratos de Porcelana pa",
+    "preco_de": "R$ 999,86",
+    "preco_por": "R$ 699,90",
+    "off": "30% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795990706.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 149,90",
     "off": "VIP",
     "tag": "🎟 NOVO CUPOM AMAZON"
-  },
-  {
-    "imagem": "v_1795990355.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Vitrô Janela Max Ar 60x60 Alumínio Com Vidro",
-    "preco_de": "R$ 220,68",
-    "preco_por": "R$ 150,95 no Pix",
-    "off": "32% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

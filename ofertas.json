@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795968105.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Camiseta Ralph Lauren Masculina Slim Algodão Manga Curta",
+    "preco_de": "R$ 250,00",
+    "preco_por": "R$ 122,50",
+    "off": "51% OFF",
+    "tag": "🎟 Cupom: MODAHOJE 🎟️"
+  },
+  {
     "imagem": "v_1795968067.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 2.998,80",
     "off": "48% OFF",
     "tag": "🎟 Cupom: 128GB"
-  },
-  {
-    "imagem": "v_1795967882.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Kit Antioleosidade  - Limpador Facial, Gel Creme Hidratante Facial Calming ",
-    "preco_de": "R$ 194,43",
-    "preco_por": "R$ 174,99",
-    "off": "10% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

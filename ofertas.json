@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795981617.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Micro-ondas 20L Prata Porta Espelhada MasterCook Midea 110V",
+    "preco_de": "R$ 589,00",
+    "preco_por": "R$ 374,10",
+    "off": "36% OFF",
+    "tag": "🎟 CUPOM: DOMINGO30"
+  },
+  {
     "imagem": "v_1795981522.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 419,88",
     "off": "58% OFF",
     "tag": "🎟 CUPOM: DOMINGO30"
-  },
-  {
-    "imagem": "v_1795981234.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Rodo de Pia Dobrável com Cabo de Bambu - Oikos",
-    "preco_de": "R$ 50,70",
-    "preco_por": "R$ 28,90",
-    "off": "43% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

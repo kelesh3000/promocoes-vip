@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795978800.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Cadeira de escritório com design ergonômico conforme NR-17, suporte lombar ",
+    "preco_de": "R$ 599,00",
+    "preco_por": "R$ 237,00",
+    "off": "60% OFF",
+    "tag": "🎟 Cupom: 69075"
+  },
+  {
     "imagem": "v_1795978770.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 39,90",
     "preco_por": "R$ 21,07",
     "off": "47% OFF",
-    "tag": "🎟 _Selecione \"programe e poupe"
-  },
-  {
-    "imagem": "v_1795978442.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Molho Barbecue Defumado Hellmann's Supreme Squeeze 380g",
-    "preco_de": "R$ 62,38",
-    "preco_por": "R$ 49,90",
-    "off": "20% OFF",
     "tag": "🎟 _Selecione \"programe e poupe"
   }
 ]

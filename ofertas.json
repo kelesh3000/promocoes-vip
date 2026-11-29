@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795967346.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Casaco Moletom Masculino Hugo Jobs Com Ziper E Capuz",
+    "preco_de": "R$ 120,00",
+    "preco_por": "R$ 62,40",
+    "off": "48% OFF",
+    "tag": "🎟 Cupom 15% OFF em R$ 159, lim"
+  },
+  {
     "imagem": "v_1795967316.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 399,86",
     "preco_por": "R$ 279,90",
     "off": "30% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795967036.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Energético Monster Ultra, 473ml, Pack com 6 Unidades",
-    "preco_de": "",
-    "preco_por": "R$ 44,94",
-    "off": "VIP",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

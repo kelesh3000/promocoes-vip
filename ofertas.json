@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795984116.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "🛍️ Aquecedor De Caneca De Café XINLEEN , Elétrico De Copos De Aquecimento R",
+    "preco_de": "",
+    "preco_por": "R$ 42,41",
+    "off": "VIP",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795983749.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 13,98",
     "off": "30% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795983280.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "VITAMINA D3 + K2 Menaquinona-7 - Fórmula com Máxima Concentração e Biodispo",
-    "preco_de": "R$ 89,00",
-    "preco_por": "R$ 43,48",
-    "off": "51% OFF",
-    "tag": "🎟 Cupom: GARANTIDO 🎟️"
   }
 ]

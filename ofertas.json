@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795978983.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Calça Jeans Flare Feminina Cintura Alta Com Elastano",
+    "preco_de": "R$ 139,00",
+    "preco_por": "R$ 66,49",
+    "off": "52% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795978864.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 237,00",
     "off": "60% OFF",
     "tag": "🎟 Cupom: 69075"
-  },
-  {
-    "imagem": "v_1795978770.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Maquina Acabamento Cortar Cabelo Barba E Pelos Kemei 032",
-    "preco_de": "R$ 78,00",
-    "preco_por": "R$ 37,31",
-    "off": "52% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

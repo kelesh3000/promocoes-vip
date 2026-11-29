@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795981234.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "🛍️ Rodo de Pia Dobrável com Cabo de Bambu - Oikos",
+    "preco_de": "R$ 50,70",
+    "preco_por": "R$ 28,90",
+    "off": "43% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795981018.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 55,95",
     "off": "28% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795980663.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
-    "preco_de": "R$ 2.399,00",
-    "preco_por": "R$ 843,05",
-    "off": "65% OFF",
-    "tag": "🎟 Resgate na página: Salve o c"
   }
 ]

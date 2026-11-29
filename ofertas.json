@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795975340.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
+    "preco_de": "R$ 39,99",
+    "preco_por": "R$ 19,94",
+    "off": "50% OFF",
+    "tag": "🎟 _Selecione \"programe e poupe"
+  },
+  {
     "imagem": "v_1795975267.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 129,52",
     "preco_por": "R$ 56,99",
     "off": "56% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795974624.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Barbeador Eletrico Depilador Pelo Removedor Int Kemei 1845",
-    "preco_de": "R$ 199,00",
-    "preco_por": "R$ 78,80",
-    "off": "60% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795970547.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Supercoffee Vanilla Latte - Classic Size (220g) - Caffeine Army",
+    "preco_de": "R$ 144,00",
+    "preco_por": "R$ 97,44",
+    "off": "32% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795970462.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 56,52",
     "off": "10% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795970062.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Electrolux Panela Elétrica vapor arroz capacidade 1,8L 10 xícaras 4 funções",
-    "preco_de": "R$ 429,90",
-    "preco_por": "R$ 284,89",
-    "off": "34% OFF",
-    "tag": "🎟 Cupom: 18480"
   }
 ]

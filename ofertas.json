@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795975778.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "CeraVe Creme Hidratante 85g",
+    "preco_de": "R$ 65,66",
+    "preco_por": "R$ 43,99",
+    "off": "33% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795975699.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 208,91 no Pix",
     "off": "VIP",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795975340.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
-    "preco_de": "R$ 39,99",
-    "preco_por": "R$ 19,94",
-    "off": "50% OFF",
-    "tag": "🎟 _Selecione \"programe e poupe"
   }
 ]

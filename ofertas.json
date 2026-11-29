@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795980653.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "Sandália Feminina Lumiss Flatform Confortável Enfeite Metalizado Tiras",
+    "preco_de": "R$ 199,72",
+    "preco_por": "R$ 71,90",
+    "off": "64% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795980279.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 85,40",
     "off": "37% OFF",
     "tag": "🎟 Cupom: CHOCOLATE"
-  },
-  {
-    "imagem": "v_1795979799.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Lixeira Inteligente Sensor Automática 12 Litros Anti  Odor LuvinCo",
-    "preco_de": "R$ 199,97",
-    "preco_por": "R$ 77,99",
-    "off": "61% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

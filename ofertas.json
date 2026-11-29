@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795967882.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "Kit Antioleosidade  - Limpador Facial, Gel Creme Hidratante Facial Calming ",
+    "preco_de": "R$ 194,43",
+    "preco_por": "R$ 174,99",
+    "off": "10% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795967849.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 30,95",
     "off": "6% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795967752.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Kit Camisetas Aramis Basic Lisa Branca/azul",
-    "preco_de": "R$ 499,00",
-    "preco_por": "R$ 199,99",
-    "off": "60% OFF",
-    "tag": "🎟 Cupom: MODAHOJE 🎟️"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795968547.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Tênis Kappa Run 200 Original Caminhada Academia",
+    "preco_de": "R$ 169,00",
+    "preco_por": "R$ 84,11",
+    "off": "50% OFF",
+    "tag": "🎟 Cupom: MODAHOJE 🎟️"
+  },
+  {
     "imagem": "v_1795968474.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 68,51",
     "off": "VIP",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795968236.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Vonder, Parafusadeira e Furadeira 12 V",
-    "preco_de": "R$ 242,08",
-    "preco_por": "R$ 108,00",
-    "off": "55% OFF",
-    "tag": "🎟 Cupom: 23990"
   }
 ]

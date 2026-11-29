@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795985430.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Go Energy Gel (10 Sachês) - Sabor Guaraná e Açai, Atlhetica Nutrition, Roxo",
+    "preco_de": "R$ 25,00",
+    "preco_por": "R$ 16,22",
+    "off": "35% OFF",
+    "tag": "🎟 _Selecione \"programe e poupe"
+  },
+  {
     "imagem": "v_1795985360.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 149,00",
     "preco_por": "R$ 74,95",
     "off": "50% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795985071.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Prateleira 2 Lugares Modelo Industrial - Porta Temperos - Porta toalhas ",
-    "preco_de": "R$ 66,56",
-    "preco_por": "R$ 59,90",
-    "off": "10% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

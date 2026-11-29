@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795967849.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Clear Shampoo Men Anticaspa Ice Cool Menthol 400Ml",
+    "preco_de": "R$ 31,99",
+    "preco_por": "R$ 20,04",
+    "off": "37% OFF",
+    "tag": "🎟 _Selecione \"programe e poupe"
+  },
+  {
     "imagem": "v_1795967806.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 499,00",
     "preco_por": "R$ 199,99",
     "off": "60% OFF",
-    "tag": "🎟 Cupom: MODAHOJE 🎟️"
-  },
-  {
-    "imagem": "v_1795967653.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Tênis Democrata Denim Pulse Casual Leve Confortável Couro",
-    "preco_de": "R$ 399,00",
-    "preco_por": "R$ 220,99",
-    "off": "45% OFF",
     "tag": "🎟 Cupom: MODAHOJE 🎟️"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795967752.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Kit Camisetas Aramis Basic Lisa Branca/azul",
+    "preco_de": "R$ 499,00",
+    "preco_por": "R$ 199,99",
+    "off": "60% OFF",
+    "tag": "🎟 Cupom: MODAHOJE 🎟️"
+  },
+  {
     "imagem": "v_1795967653.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 89,00",
     "off": "50% OFF",
     "tag": "🎟 Cupom: MODAHOJE 🎟️"
-  },
-  {
-    "imagem": "v_1795967453.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Kit 2 Bloqueadores de Odores Sanitários FreeCô Original ​– 60ml cada",
-    "preco_de": "R$ 43,71",
-    "preco_por": "R$ 38,90",
-    "off": "11% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

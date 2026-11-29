@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795992347.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Apple iPhone 15 (256 GB) — Preto",
+    "preco_de": "R$ 6.799,00",
+    "preco_por": "R$ 3.999,00",
+    "off": "41% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795992286.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 53,00",
     "off": "34% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795991909.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Mixer Power Inox 3 em 1 600W Elgin Lunar 110V - Mixer, triturador e batedor",
-    "preco_de": "R$ 119,99",
-    "preco_por": "R$ 75,79",
-    "off": "37% OFF",
-    "tag": "🎟 CUPOM: 15DOMINGO"
   }
 ]

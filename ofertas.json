@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795970674.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "🛍️ Jogo de Lençol  Casal e Queen 3 Peças 500 Fios Cem Porcento Toque algodã",
+    "preco_de": "R$ 70,00",
+    "preco_por": "R$ 39,90",
+    "off": "43% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795970547.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 42,26",
     "preco_por": "R$ 33,99",
     "off": "20% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795970199.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Tábua Inteligente De Carne Para Churrasco Madeira C/ Gaveta e 2 Potes",
-    "preco_de": "R$ 62,80",
-    "preco_por": "R$ 56,52",
-    "off": "10% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

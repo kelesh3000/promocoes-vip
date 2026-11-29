@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795966837.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Tênis Advantage Base 2.0 adidas",
+    "preco_de": "R$ 299,00",
+    "preco_por": "R$ 199,99",
+    "off": "33% OFF",
+    "tag": "🎟 Cupom: TJ4MELI 🎟️"
+  },
+  {
     "imagem": "v_1795966833.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 29,99",
     "off": "66% OFF",
     "tag": "🎟 Cupom: OFERTAS35 🎟️"
-  },
-  {
-    "imagem": "v_1795966632.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Kit 2 Cuecas Boxer Algodão Cotton Confortável Calvin Klein",
-    "preco_de": "R$ 149,00",
-    "preco_por": "R$ 96,99",
-    "off": "35% OFF",
-    "tag": "🎟 Cupom: MODAHOJE 🎟️"
   }
 ]

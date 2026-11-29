@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795981255.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Philips Walita Fritadeira Airfryer Forno 12 Litros, Preta, 110V",
+    "preco_de": "R$ 999,90",
+    "preco_por": "R$ 419,88",
+    "off": "58% OFF",
+    "tag": "🎟 CUPOM: DOMINGO30"
+  },
+  {
     "imagem": "v_1795981234.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 99,98",
     "preco_por": "R$ 46,99",
     "off": "53% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795980740.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Camiseta Masculina Academia Dry Lupo Blusa Sport Fit",
-    "preco_de": "R$ 78,00",
-    "preco_por": "R$ 55,95",
-    "off": "28% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

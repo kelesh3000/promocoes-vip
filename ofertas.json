@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795995636.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "🛍️ Combo Clareador Percabonato de Sódio + Bicarbonato  de Sódio.",
+    "preco_de": "",
+    "preco_por": "R$ 90,90",
+    "off": "VIP",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795995160.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 618,43",
     "off": "45% OFF",
     "tag": "🎟 Aplique o cupom de 5% OFF no"
-  },
-  {
-    "imagem": "v_1795994677.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Kit 5 Prendedor Multifuncional Grande À Prova de Vento para Cobertor Len",
-    "preco_de": "R$ 35,00",
-    "preco_por": "R$ 21,00",
-    "off": "40% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

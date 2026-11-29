@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795977620.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Clear Men Shampoo Anticaspa Turbo Max Power 350ml",
+    "preco_de": "R$ 32,47",
+    "preco_por": "R$ 29,22",
+    "off": "10% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795977545.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 75,04",
     "off": "46% OFF",
     "tag": "🎟 Cupom: ECONOMIZE 🎟️"
-  },
-  {
-    "imagem": "v_1795977268.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Whey Protein Max Titanium, Sabor Cookies and Cream, 900g",
-    "preco_de": "R$ 199,89",
-    "preco_por": "R$ 141,00",
-    "off": "29% OFF",
-    "tag": "🎟 _Selecione \"programe e poupe"
   }
 ]

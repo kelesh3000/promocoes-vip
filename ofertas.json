@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796049413.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "Oferta Imperdível Shopee",
+    "preco_de": "R$ 40,45",
+    "preco_por": "R$ 17,80",
+    "off": "56% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1796049395.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 69,90 à vista",
     "off": "61% OFF",
     "tag": "🎟 Resgate na página: Salve o c"
-  },
-  {
-    "imagem": "v_1796049195.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "NIVEA SUN Protetor Solar Facial Toque Seco Antissinais FPS 70 40ml - Com mu",
-    "preco_de": "",
-    "preco_por": "R$ 75,19 à vista",
-    "off": "VIP",
-    "tag": "🎟 selecione \"Programe e Poupe\""
   }
 ]

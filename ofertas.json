@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796007419.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "L'Oréal Paris Elseve Óleo Extraordinário Finalizador Capilar, Nutrição Prof",
+    "preco_de": "R$ 49,90",
+    "preco_por": "R$ 18,99",
+    "off": "62% OFF",
+    "tag": "🎟 _Selecione \"programe e poupe"
+  },
+  {
     "imagem": "v_1796007053.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 53,91",
     "off": "37% OFF",
     "tag": "🎟 Resgate na página: Salve o c"
-  },
-  {
-    "imagem": "v_1796005526.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Tênis Nike V5 Runner Feminino",
-    "preco_de": "R$ 649,00",
-    "preco_por": "R$ 473,67",
-    "off": "27% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

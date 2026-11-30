@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795998103.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "Tênis Olympikus Acqua Feminino Original Confortável Academia Macio Corridas",
+    "preco_de": "R$ 249,99",
+    "preco_por": "R$ 214,99",
+    "off": "14% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795997775.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 76,00",
     "preco_por": "R$ 33,24",
     "off": "56% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795997592.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Dr. Peanut Pasta De Amendoim 600g Sabor Leite Em Pó",
-    "preco_de": "R$ 62,00",
-    "preco_por": "R$ 37,88",
-    "off": "39% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795997592.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Dr. Peanut Pasta De Amendoim 600g Sabor Leite Em Pó",
+    "preco_de": "R$ 62,00",
+    "preco_por": "R$ 37,88",
+    "off": "39% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795997555.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 49,90",
     "preco_por": "R$ 24,95",
     "off": "50% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795997043.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Kit 3 Camisetas Masculina Dry Alpha Lobo Geométrico",
-    "preco_de": "R$ 149,00",
-    "preco_por": "R$ 99,99",
-    "off": "33% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

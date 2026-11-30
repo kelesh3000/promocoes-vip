@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796056342.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Suplemento em pasta Dr. Peanut Melhor Pasta de Amendoim amentoim cremosa sa",
+    "preco_de": "R$ 62,00",
+    "preco_por": "R$ 39,78",
+    "off": "36% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1796056324.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 78,00",
     "preco_por": "R$ 59,24",
     "off": "24% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1796056287.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Kit 6 Tapete De Banheiro Bolinha Microfibra Antiderrapante Cor sortido Cort",
-    "preco_de": "R$ 99,00",
-    "preco_por": "R$ 71,24",
-    "off": "28% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

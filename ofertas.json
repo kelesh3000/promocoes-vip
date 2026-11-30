@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796008951.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "La Roche-Posay Cicaplast Baume B5+ Cuidado Multirreparador Calmante",
+    "preco_de": "R$ 89,90",
+    "preco_por": "R$ 55,91",
+    "off": "38% OFF",
+    "tag": "🎟 Resgate na página: Salve o c"
+  },
+  {
     "imagem": "v_1796008934.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 5.499,00",
     "off": "30% OFF",
     "tag": "🎟 Cupom: LS60D"
-  },
-  {
-    "imagem": "v_1796008631.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Havaianas Chinelo Slim Square Logo Metallic Feminino Pop Up Rose Gold - 39",
-    "preco_de": "R$ 64,99",
-    "preco_por": "R$ 31,34",
-    "off": "52% OFF",
-    "tag": "🎟 Resgate na página: Salve o c"
   }
 ]

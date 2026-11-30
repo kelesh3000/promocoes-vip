@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796008524.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "Grand Theft Auto VI PlayStation 5",
+    "preco_de": "",
+    "preco_por": "R$ 319,00",
+    "off": "VIP",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1796008033.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 18,99",
     "off": "62% OFF",
     "tag": "🎟 _Selecione \"programe e poupe"
-  },
-  {
-    "imagem": "v_1796007053.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Kit 3 Pijamas Samba Canção Short Bermuda Masculino Cordoba",
-    "preco_de": "R$ 78,00",
-    "preco_por": "R$ 32,20",
-    "off": "59% OFF",
-    "tag": "🎟 _Aplique o Cupom de 30% OFF "
   }
 ]

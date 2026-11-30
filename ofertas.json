@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795998560.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Camiseta Masculina Básica Slim Algodão - Várias Cores Ogochi",
+    "preco_de": "R$ 69,00",
+    "preco_por": "R$ 50,46",
+    "off": "27% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795998419.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 214,99",
     "off": "14% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795997775.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Philips Aparador e Barbeador Elétrico Série 3000 All-in-One 9 em 1",
-    "preco_de": "R$ 249,90",
-    "preco_por": "R$ 129,00",
-    "off": "48% OFF",
-    "tag": "🎟 Resgate na página: Salve o c"
   }
 ]

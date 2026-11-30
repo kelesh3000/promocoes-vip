@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795997775.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Philips Aparador e Barbeador Elétrico Série 3000 All-in-One 9 em 1",
+    "preco_de": "R$ 249,90",
+    "preco_por": "R$ 129,00",
+    "off": "48% OFF",
+    "tag": "🎟 Resgate na página: Salve o c"
+  },
+  {
     "imagem": "v_1795997740.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 62,00",
     "preco_por": "R$ 37,88",
     "off": "39% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795997555.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "🛍️ Kit 4 Fixadores Prendedor Clip Com Trava Invisível Para Lençol Colchão U",
-    "preco_de": "R$ 39,98",
-    "preco_por": "R$ 19,99",
-    "off": "50% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

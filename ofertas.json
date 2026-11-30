@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796008740.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Samsung Vision AI TV 55\" OLED 4K S85H 26/2027",
+    "preco_de": "R$ 7.899,00",
+    "preco_por": "R$ 5.499,00",
+    "off": "30% OFF",
+    "tag": "🎟 Cupom: LS60D"
+  },
+  {
     "imagem": "v_1796008631.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 89,00",
     "off": "44% OFF",
     "tag": "🎟 Resgate na página: Salve o c"
-  },
-  {
-    "imagem": "v_1796007683.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Ar Condicionado Inverter Hisense Hi Wall Eco Plus R-32 sem Wi-fi 9.000 Btus",
-    "preco_de": "R$ 1.944,00",
-    "preco_por": "R$ 119,00",
-    "off": "94% OFF",
-    "tag": "🎟 Cupom: 45900"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796001016.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Cerveja Spaten, Puro Malte, Lata 350ml, Pack com 12 unidades",
+    "preco_de": "",
+    "preco_por": "R$ 42,32",
+    "off": "VIP",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1796000661.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 56,04",
     "off": "20% OFF",
     "tag": "🎟 Resgate na página: Salve o c"
-  },
-  {
-    "imagem": "v_1796000042.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Escada banqueta de alumínio 2 degraus + patamar - BAQ003 - Agata",
-    "preco_de": "R$ 158,21",
-    "preco_por": "R$ 132,90",
-    "off": "16% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796049392.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Relógio Dumont Berlim Analógico Masculino de Aço Prata e Preto",
+    "preco_de": "R$ 279,00",
+    "preco_por": "R$ 165,99",
+    "off": "41% OFF",
+    "tag": "🎟 Cupom: 25% OFF 🎟️"
+  },
+  {
     "imagem": "v_1796049364.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 599,99",
     "off": "47% OFF",
     "tag": "🎟 Resgate na página: R$ 569 co"
-  },
-  {
-    "imagem": "v_1796049072.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F",
-    "preco_de": "R$ 899,00",
-    "preco_por": "R$ 597,92",
-    "off": "33% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796049531.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Leave-in Spray Rapunzel Milk Lola Cosmetics, 250ml",
+    "preco_de": "R$ 59,90",
+    "preco_por": "R$ 19,06 à vista",
+    "off": "68% OFF",
+    "tag": "🎟 Selecione \"Programe e Poupe\""
+  },
+  {
     "imagem": "v_1796049443.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 57,95",
     "off": "17% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1796049392.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Relógio Dumont Berlim Analógico Masculino de Aço Prata e Preto",
-    "preco_de": "R$ 279,00",
-    "preco_por": "R$ 165,99",
-    "off": "41% OFF",
-    "tag": "🎟 Cupom: 25% OFF 🎟️"
   }
 ]

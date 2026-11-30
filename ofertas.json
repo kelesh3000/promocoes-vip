@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796056246.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Perfume Compartilhável Effervescent 100 ml - LAB 8 Niche",
+    "preco_de": "R$ 197,00",
+    "preco_por": "R$ 155,00",
+    "off": "21% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1796056241.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 27,54",
     "off": "65% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1796054694.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Sensodyne Creme Dental Branqueador Extra Fresh com Flúor, Leve 3 e Pague 2,",
-    "preco_de": "R$ 36,90",
-    "preco_por": "R$ 22,17 à vista",
-    "off": "40% OFF",
-    "tag": "🎟 selecione \"Programe e Poupe\""
   }
 ]

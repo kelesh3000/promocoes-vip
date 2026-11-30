@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796049027.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Copo Stanley Quencher Ash 1.18L",
+    "preco_de": "R$ 359,00",
+    "preco_por": "R$ 167,80",
+    "off": "53% OFF",
+    "tag": "🎟 Cupom: OFERTABF20"
+  },
+  {
     "imagem": "v_1796048990.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 39,90",
     "off": "33% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1796048500.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Air Fryer Oven Philco 12L 1800W 4 em 1 PFR2200P 127V",
-    "preco_de": "R$ 399,00",
-    "preco_por": "R$ 377,00",
-    "off": "6% OFF",
-    "tag": "🎟 Resgate na página: Salve o c"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795999380.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Echo Dot Smart speaker com Alexa, som vibrante e potente, Wi-Fi e Bluetooth",
+    "preco_de": "R$ 649,00",
+    "preco_por": "R$ 289,00",
+    "off": "55% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795999136.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 89,52",
     "off": "VIP",
     "tag": "🎟 Resgate na página: Salve o c"
-  },
-  {
-    "imagem": "v_1795998651.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Caixa 18un Ração Úmida Granplus Sache Gato Adulto Atum 85g",
-    "preco_de": "R$ 73,38",
-    "preco_por": "R$ 49,90",
-    "off": "32% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

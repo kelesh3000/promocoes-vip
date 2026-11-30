@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795999745.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Salgadinho Batata Frita Pringles Tripack Especial Festa do Futebol",
+    "preco_de": "R$ 32,90",
+    "preco_por": "R$ 22,90",
+    "off": "30% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795999561.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 649,00",
     "preco_por": "R$ 289,00",
     "off": "55% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795999136.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Bandeja Espelhada De Mesa Para Sala Jantar Bebidas Bar ​30x40",
-    "preco_de": "R$ 79,57",
-    "preco_por": "R$ 54,90",
-    "off": "31% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

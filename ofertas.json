@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796002251.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Salgadinho de Batata Ruffles Tira Onda, Original, 134g",
+    "preco_de": "R$ 11,99",
+    "preco_por": "R$ 7,83",
+    "off": "35% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1796001016.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 140,59",
     "off": "57% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1796000186.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "KESS ESCOVA DENTAL ELÉTRICA SONI-K 100",
-    "preco_de": "R$ 70,00",
-    "preco_por": "R$ 56,04",
-    "off": "20% OFF",
-    "tag": "🎟 Resgate na página: Salve o c"
   }
 ]

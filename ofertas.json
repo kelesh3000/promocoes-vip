@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796049195.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "NIVEA SUN Protetor Solar Facial Toque Seco Antissinais FPS 70 40ml - Com mu",
+    "preco_de": "",
+    "preco_por": "R$ 75,19 à vista",
+    "off": "VIP",
+    "tag": "🎟 selecione \"Programe e Poupe\""
+  },
+  {
     "imagem": "v_1796049158.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 11,99",
     "off": "60% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1796049027.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Copo Stanley Quencher Ash 1.18L",
-    "preco_de": "R$ 359,00",
-    "preco_por": "R$ 167,80",
-    "off": "53% OFF",
-    "tag": "🎟 Cupom: OFERTABF20"
   }
 ]

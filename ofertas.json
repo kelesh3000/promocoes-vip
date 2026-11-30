@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1795999561.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "Varal Sanfonado 80 cm Parede Retrátil Preto Apartamento Lavanderia",
+    "preco_de": "R$ 73,16",
+    "preco_por": "R$ 59,99",
+    "off": "18% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1795999525.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -27,16 +37,6 @@
     "preco_de": "R$ 79,57",
     "preco_por": "R$ 54,90",
     "off": "31% OFF",
-    "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1795998945.jpg",
-    "loja": "Mercado Livre",
-    "tempo": "agora",
-    "titulo": "Kit Tripack Meias Fila Cano Alto Fbox Masculina Preta 3 Meia",
-    "preco_de": "R$ 79,00",
-    "preco_por": "R$ 37,99",
-    "off": "52% OFF",
     "tag": "🔥 Postado agora no grupo"
   }
 ]

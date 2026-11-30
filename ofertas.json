@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796049443.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Perfume Masculino Eau de Parfum Azzaro The Most Wanted Intense 100 ml",
+    "preco_de": "R$ 909,00",
+    "preco_por": "R$ 478,79",
+    "off": "47% OFF",
+    "tag": "🎟 Cupom: OFERTABF20 🎟️"
+  },
+  {
     "imagem": "v_1796049413.jpg",
     "loja": "Shopee",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 165,99",
     "off": "41% OFF",
     "tag": "🎟 Cupom: 25% OFF 🎟️"
-  },
-  {
-    "imagem": "v_1796049364.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Conjunto de 6 Copos e 1 Jarra de Vidro Sodo-Cálcico Rojemac Transparente",
-    "preco_de": "R$ 180,96",
-    "preco_por": "R$ 69,90 à vista",
-    "off": "61% OFF",
-    "tag": "🎟 Resgate na página: Salve o c"
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796049780.jpg",
+    "loja": "Shopee",
+    "tempo": "agora",
+    "titulo": "Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno",
+    "preco_de": "R$ 92,26",
+    "preco_por": "R$ 59,97",
+    "off": "35% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1796049699.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 478,79",
     "off": "47% OFF",
     "tag": "🎟 Cupom: OFERTABF20 🎟️"
-  },
-  {
-    "imagem": "v_1796049413.jpg",
-    "loja": "Shopee",
-    "tempo": "agora",
-    "titulo": "Oferta Imperdível Shopee",
-    "preco_de": "R$ 40,45",
-    "preco_por": "R$ 17,80",
-    "off": "56% OFF",
-    "tag": "🔥 Postado agora no grupo"
   }
 ]

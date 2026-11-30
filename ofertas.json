@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796051426.jpg",
+    "loja": "Mercado Livre",
+    "tempo": "agora",
+    "titulo": "Perfume Masculino Eau de Toilette Ralph Lauren Polo Blue 125 ml",
+    "preco_de": "R$ 829,00",
+    "preco_por": "R$ 453,99",
+    "off": "45% OFF",
+    "tag": "🔥 Postado agora no grupo"
+  },
+  {
     "imagem": "v_1796051368.jpg",
     "loja": "Mercado Livre",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 999,00",
     "off": "33% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1796050994.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
-    "preco_de": "",
-    "preco_por": "R$ 21,98",
-    "off": "VIP",
-    "tag": "🎟 selecione \"Programe e Poupe\""
   }
 ]

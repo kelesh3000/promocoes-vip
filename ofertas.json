@@ -1,5 +1,15 @@
 [
   {
+    "imagem": "v_1796056324.jpg",
+    "loja": "Amazon",
+    "tempo": "agora",
+    "titulo": "Jogo de Panelas Tramontina Allegra em Aço Inox com Fundo Triplo 5 Peças",
+    "preco_de": "R$ 720,54",
+    "preco_por": "R$ 375,24",
+    "off": "48% OFF",
+    "tag": "🎟 Resgate na página: Salve o c"
+  },
+  {
     "imagem": "v_1796056314.jpg",
     "loja": "Amazon",
     "tempo": "agora",
@@ -28,15 +38,5 @@
     "preco_por": "R$ 71,24",
     "off": "28% OFF",
     "tag": "🔥 Postado agora no grupo"
-  },
-  {
-    "imagem": "v_1796056269.jpg",
-    "loja": "Amazon",
-    "tempo": "agora",
-    "titulo": "Máquina de Lavar Branca 14kg Brastemp com Smart Sensor e Lavagem Rápida - B",
-    "preco_de": "R$ 2.349,00",
-    "preco_por": "R$ 1.680,33",
-    "off": "28% OFF",
-    "tag": "🎟 Cupom: BWJ14AB"
   }
 ]
